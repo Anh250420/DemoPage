@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Demo Page</title>
+</head>
+<body>
+
+<h1>This is a heading</h1>
+<p>This is a paragraph.</p>
+
+<p><a id="webview-td-012-00-btn01" href="#">webview-td-012-00-btn01</a></p>
+<p><a id="webview-td-012-00-btn02" href="#">webview-td-012-00-btn02</a></p>
+<p><a id="webview-td-012-01-btn01" href="#">webview-td-012-01-btn01</a></p>
+<p><a id="webview-td-012-02-btn01" href="#">webview-td-012-02-btn01</a></p>
+<p><a id="webview-td-012-03-btn01" href="#">webview-td-012-03-btn01</a></p>
+<p><a id="webview-td-012-03-btn02" href="#">webview-td-012-03-btn02</a></p>
+<p><a id="webview-td-012-04-btn01" href="#">webview-td-012-04-btn01</a></p>
+<p><a id="webview-td-012-05-btn01" href="#">webview-td-012-05-btn01</a></p>
+
+<script>
+document.addEventListener("click", function(event) {
+    if (event.target.tagName === "A") {
+        event.preventDefault();
+        alert("Clicked: " + event.target.id);
+    }
+});
+</script>
+
+</body>
+</html>
